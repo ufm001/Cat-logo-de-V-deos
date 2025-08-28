@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Programação</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#videos">Vídeos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+      </ul>
+    </nav>
+    <h1>Catálogo de Programação</h1>
+  </header>
+
+  <!-- SEÇÃO INÍCIO -->
+  <section id="inicio" class="inicio">
+    <h2>Bem-vindo ao Catálogo</h2>
+    <p>Aqui você encontra vídeos interessantes sobre programação para começar sua jornada.</p>
+    <a href="#videos"><button>Explorar Vídeos</button></a>
+  </section>
+
+  <!-- SEÇÃO VÍDEOS -->
+  <main id="videos" class="container">
+    <section class="video-card">
+      <iframe src="https://www.youtube.com/embed/nODe5lFcGpg" title="Programação Java para Iniciantes" frameborder="0" allowfullscreen></iframe>
+      <h2>Programação Java — Iniciantes</h2>
+      <button onclick="playVideo(this)">▶ Assistir agora</button>
+    </section>
+
+    <section class="video-card">
+      <iframe src="https://www.youtube.com/embed/vvThhk2btO8" title="Aprenda a programar - Introdução" frameborder="0" allowfullscreen></iframe>
+      <h2>Aprenda a programar — Introdução</h2>
+      <button onclick="playVideo(this)">▶ Assistir agora</button>
+    </section>
+
+    <section class="video-card">
+      <iframe src="https://www.youtube.com/embed/gMxQ8vxH9Vk" title="Lógica de programação — Por onde começar?" frameborder="0" allowfullscreen></iframe>
+      <h2>Lógica de programação — Por onde começar?</h2>
+      <button onclick="playVideo(this)">▶ Assistir agora</button>
+    </section>
+  </main>
+
+  <!-- SEÇÃO SOBRE -->
+  <section id="sobre" class="sobre">
+    <h2>Sobre o Catálogo</h2>
+    <p>Este catálogo foi criado para reunir vídeos interessantes sobre programação e ajudar iniciantes a dar os primeiros passos no mundo da tecnologia. Aqui você pode explorar diferentes conteúdos e começar sua jornada no desenvolvimento de software.</p>
+  </section>
+
+  <footer>
+    <p>Catálogo de Programação • Feito em HTML e CSS</p>
+  </footer>
+
+  <script>
+    // Botão rola até o vídeo
+    function playVideo(btn) {
+      const iframe = btn.parentElement.querySelector("iframe");
+      iframe.scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
